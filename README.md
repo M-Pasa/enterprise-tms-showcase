@@ -9,7 +9,7 @@
 ![ASP.NET Core 10](https://img.shields.io/badge/ASP.NET_Core-10-512BD4)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927)
 
-[Features](#features) · [Screenshots](#screenshots) · [Approval workflow](#approval-workflow) · [Architecture](#architecture) · [Example walkthrough](docs/workflow-walkthrough.md)
+[Features](#features) · [Screenshots](#screenshots) · [Approval workflow](#approval-workflow) · [Architecture](#architecture) · [My contributions](#my-contributions) · [Example walkthrough](docs/workflow-walkthrough.md)
 
 </div>
 
@@ -101,5 +101,17 @@ flowchart LR
 | API and data | ASP.NET Core 10, Entity Framework Core 10, SQL Server |
 | Authentication | JWT bearer authentication and role-based authorization |
 | Frontend testing | Vitest and React Testing Library |
+
+## My Contributions
+
+- Designed the application's UI/UX in Figma, covering role-specific dashboards, task workflows, and responsive layouts.
+- Developed the frontend using React, TypeScript, and Tailwind CSS, integrating it with the ASP.NET Core REST API.
+- Configured GitHub Actions CI/CD workflows and deployed the application to Microsoft Azure for testing.
+- Migrated the testing environment to Hostinger for the frontend and a self-hosted Raspberry Pi running Docker containers for the backend and SQL Server database.
+- Maintained and troubleshot the testing infrastructure for approximately one month.
+
+## Deployment & Project Status
+
+The application reached the MVP testing stage and was evaluated by the development team and product owner. It did not proceed to a final production rollout.
 
 This portfolio repository contains the project overview, architecture, and workflow documentation. The application source is private.
