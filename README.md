@@ -51,6 +51,12 @@ The manager sees tasks that need attention across three sites, along with comple
 
 ![Manager Control Center showing task metrics, priority work across three sites, recent activity, and a trends chart](docs/screenshots/manager-dashboard.png)
 
+### Mobile worker view
+
+On a phone, the worker sees the task status and submit button above the checklist, with navigation along the bottom.
+
+<img src="docs/screenshots/worker-task-mobile.png" width="360" alt="Mobile worker task detail showing the Submit Task button, three completed checklist items, and bottom navigation">
+
 ## Approval workflow
 
 ```mermaid
