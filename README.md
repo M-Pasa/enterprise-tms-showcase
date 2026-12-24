@@ -9,7 +9,7 @@
 ![ASP.NET Core 10](https://img.shields.io/badge/ASP.NET_Core-10-512BD4)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927)
 
-[Features](#features) · [Approval workflow](#approval-workflow) · [Architecture](#architecture) · [Example walkthrough](docs/workflow-walkthrough.md)
+[Features](#features) · [Screenshots](#screenshots) · [Approval workflow](#approval-workflow) · [Architecture](#architecture) · [Example walkthrough](docs/workflow-walkthrough.md)
 
 </div>
 
@@ -28,6 +28,28 @@ The approval route is calculated for each assignment from the creator and assign
 | Review and revision | Route submissions through role-based approvals. Reviewers can record a reason when returning work for revision. |
 | Location management | Organize work by location and sublocation and associate staff and reviewers with the areas they cover. |
 | Operational visibility | Use role-specific dashboards, filtered task lists, notifications, and an administrative activity log. |
+
+## Screenshots
+
+Captured from the application using fictional demo data and neutral branding.
+
+### Worker task detail
+
+A worker completes the exit signage checklist, adds an inspection note as evidence, and prepares to submit the task.
+
+![Worker task detail showing a completed three-item checklist, a written inspection note, and the Submit Task button](docs/screenshots/worker-task-detail.png)
+
+### Reviewer queue
+
+The submitted inspection appears in the RM Leader’s queue. Opening it brings up the evidence and the controls to approve or return the task for revision.
+
+![RM Leader dashboard with three pending submissions, including the exit signage inspection](docs/screenshots/reviewer-queue.png)
+
+### Manager dashboard
+
+The manager sees tasks that need attention across three sites, along with completion trends and recent activity.
+
+![Manager Control Center showing task metrics, priority work across three sites, recent activity, and a trends chart](docs/screenshots/manager-dashboard.png)
 
 ## Approval workflow
 
